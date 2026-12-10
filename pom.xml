@@ -33,7 +33,7 @@
 		
 		<repository>
 		    <id>nexusRepo</id>
-		    <url>http://3.25.192.184:8081/repository/JavaAppRepo/</url>
+		    <url>http://3.106.113.165:8081/repository/apprepo/</url>
 		</repository>
   	</distributionManagement>
 	
